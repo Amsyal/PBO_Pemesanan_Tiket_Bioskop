@@ -1,0 +1,14 @@
+package com.projekpbo.pemesanan_tiket_bioskop;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloController {
+
+    @GetMapping("/hello")
+    public String Hello() {
+        return "Hello World";
+    }
+
+}
